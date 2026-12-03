@@ -1,4 +1,4 @@
-import { Eyebrow } from "./ui";
+import { Eyebrow, getWhatsAppUrl } from "./ui";
 
 export default function JournalFooter({
   palaceImage,
@@ -48,7 +48,12 @@ export default function JournalFooter({
             <br />
             <em>the journey.</em>
           </h2>
-          <a className="circle-link" href="mailto:maison@yesmepremium.com">
+          <a
+            className="circle-link"
+            href={getWhatsAppUrl("Hello YESME, I would like to get in touch.")}
+            target="_blank"
+            rel="noreferrer"
+          >
             Get in touch <span>↗</span>
           </a>
         </div>
@@ -78,8 +83,20 @@ export default function JournalFooter({
             <a href="https://www.instagram.com/yesme.premium/" target="_blank" rel="noreferrer">
               Instagram
             </a>
-            <a href="#contact">Wholesale Enquiry</a>
-            <a href="mailto:maison@yesmepremium.com">Email Us</a>
+            <a
+              href={getWhatsAppUrl("Hello YESME, I have a wholesale enquiry.")}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Wholesale Enquiry
+            </a>
+            <a
+              href={getWhatsAppUrl()}
+              target="_blank"
+              rel="noreferrer"
+            >
+              WhatsApp: 96454 35555
+            </a>
           </div>
           <div>
             <h4>Newsletter</h4>

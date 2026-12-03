@@ -1,4 +1,4 @@
-import { Eyebrow } from "./ui";
+import { Eyebrow, getWhatsAppUrl } from "./ui";
 
 export default function CraftSpotlight({ craftImage, giftingImage }) {
   return (
@@ -67,7 +67,12 @@ export default function CraftSpotlight({ craftImage, giftingImage }) {
               <dd>Calming Lavender</dd>
             </div>
           </dl>
-          <a className="solid-button" href="#contact">
+          <a
+            className="solid-button"
+            href={getWhatsAppUrl("Hello YESME, I would like to enquire about YESME Lavender Mist.")}
+            target="_blank"
+            rel="noreferrer"
+          >
             Enquire Now <span>↗</span>
           </a>
         </div>

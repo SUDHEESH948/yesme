@@ -1,3 +1,11 @@
+export const WHATSAPP_NUMBER = "919645435555";
+
+export function getWhatsAppUrl(
+  message = "Hello YESME, I would like to enquire about your air fresheners.",
+) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
 export function Bottle({ tone = "plum", label = "YESME", large = false }) {
   return (
     <div
